@@ -12,7 +12,7 @@ Languages I am studying:
 
 Reach me at - edwardpthompson214@gmail.com
 
-10 Things that annoy me
+10 Things that annoy me:
 - Inconsistent punctuation.
 - Repetition
 - Wordy sentences
