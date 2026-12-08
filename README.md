@@ -15,8 +15,8 @@ Reach me at - edwardpthompson214@gmail.com
 10 Things that annoy me:
 - Inconsistent punctuation.
 - Repetition
-- Wordy sentences
-- uncapitalised words at the start of sentences.
+- Unnecessarily wordy sentences
+- uncapitalised words at the start of sentences where you really should have one.
 - Repetition
 - Lists
 - Unfinished work
