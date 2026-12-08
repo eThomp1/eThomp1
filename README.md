@@ -1,10 +1,26 @@
 ## Hi, I'm Edward Thompson
+He/Him
 
 I am currently studying at [Leeds Beckett University](https://www.leedsbeckett.ac.uk/)
 
+Current Interest - Raspberry Pi i have ignored for years, what can I make it do?
+
 Languages I am studying:
 - Python
-- to be continued
+- C
+- etc
+
+Reach me at - edwardpthompson214@gmail.com
+
+10 Things that annoy me
+- Inconsistent punctuation.
+- Repetition
+- Wordy sentences
+- uncapitalised words at the start of sentences.
+- Repetition
+- Lists
+- Unfinished work
+- Irony
 <!--
 **eThomp1/eThomp1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
